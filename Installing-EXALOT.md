@@ -1,0 +1,1 @@
+Here you find instructions how to set up an EXALOT server on a computer providing PHP & MySQL. For now, the wiki is tested. 
